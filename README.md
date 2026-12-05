@@ -1,4 +1,4 @@
-<!--# 💫 About Me:
+# 💫 About Me:
 I'm a software developer passionate about building practical solutions through code. I enjoy working with Python, backend development, and databases, while exploring AI/ML and data science. Always learning, experimenting, and turning ideas into projects.
 
 
